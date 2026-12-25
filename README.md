@@ -59,7 +59,7 @@ npm install
 
 ### Environment variables
 
-Create a `.env` file in the project root and set:
+Copy `.env.example` to `.env` in the project root and set:
 
 ```bash
 VITE_MAPBOX_TOKEN=your_mapbox_token_here
